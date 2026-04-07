@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Tags on Bug’s End</title>
+    <link>http://localhost:1313/blog/tags/</link>
+    <description>Recent content in Tags on Bug’s End</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 08 Apr 2026 01:30:00 +0200</lastBuildDate>
+    <atom:link href="http://localhost:1313/blog/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI</title>
+      <link>http://localhost:1313/blog/tags/ai/</link>
+      <pubDate>Wed, 08 Apr 2026 01:30:00 +0200</pubDate>
+      <guid>http://localhost:1313/blog/tags/ai/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>QA Strategy</title>
+      <link>http://localhost:1313/blog/tags/qa-strategy/</link>
+      <pubDate>Wed, 08 Apr 2026 01:30:00 +0200</pubDate>
+      <guid>http://localhost:1313/blog/tags/qa-strategy/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Software Engineering</title>
+      <link>http://localhost:1313/blog/tags/software-engineering/</link>
+      <pubDate>Wed, 08 Apr 2026 01:30:00 +0200</pubDate>
+      <guid>http://localhost:1313/blog/tags/software-engineering/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

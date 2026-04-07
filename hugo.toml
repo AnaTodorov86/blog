@@ -1,0 +1,41 @@
+baseURL = "https://ana.qa.rs/blog/"
+languageCode = "en-us"
+title = "Bug’s End"
+theme = "PaperMod"
+paginate = 10
+
+[params]
+  author = "Ana"
+  description = "Thoughts on QA, testing, and software development"
+  defaultTheme = "auto"          # light/dark/auto
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true     # copy button on code blocks
+  ShowToc = true                 # table of contents on posts
+
+[params.homeInfoParams]
+  Title = "Don't panic, I'm a QA!"
+  Content = "I break software so you don’t have to. I write about QA, engineering, and why your automation suite needs a brain, not just a prompt. My goal? Making sure your software survives the real world, because it’s automated is not a personality trait."
+
+[[params.socialIcons]]
+  name = "github"
+  url = "https://github.com/AnaTodorov86"
+[[params.socialIcons]]
+  name = "rss"
+  url = "/blog/index.xml"
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+  series = "series"
+
+[markup.highlight]
+  style = "dracula"              # syntax highlight theme
+  lineNos = true
+  lineNumbersInTable = true
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]
